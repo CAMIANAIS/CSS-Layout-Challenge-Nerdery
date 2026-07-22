@@ -1,0 +1,18 @@
+.sidebar {
+  width: 172px;
+  margin-top: auto;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.right {
+  width: 252px;
+}
+
+
+.container {
+  display: flex;
+  gap: 19px;
+}
